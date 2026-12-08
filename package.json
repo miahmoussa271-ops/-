@@ -1,0 +1,9 @@
+{
+  "name": "classic-hidden-pictures-booklet",
+  "version": "2.0.0",
+  "private": true,
+  "description": "童年经典《图画捉迷藏》原版线描珍藏册 · 豆包 / DeepSeek / GPT / Claude 四大复杂度段位",
+  "scripts": {
+    "dev": "npx serve . -l 3000"
+  }
+}
